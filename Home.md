@@ -5,6 +5,7 @@
 
 
 `class Graph(abc.ABC):`
+
      `def __init__(self, numVertices, directed=False):`
            `self.numVertices = numVertices`
            `self.directed = directed`
