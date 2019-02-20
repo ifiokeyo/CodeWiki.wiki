@@ -1,5 +1,3 @@
-**Adjacency Matrix**
-
 import numpy as np
 import abc
 
