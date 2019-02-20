@@ -3,7 +3,6 @@ import abc
 
 
 class Graph(abc.ABC):
-
      def __init__(self, numVertices, directed=False):
            self.numVertices = numVertices
            self.directed = directed
@@ -28,9 +27,13 @@ class Graph(abc.ABC):
      def display(self):
          pass
 
+
+
 class AdjacencyMatrixGraph(Graph):
       def __init__(self, numVertices, directed=False):
-           super(AdjacencyMatrixGraph, self).__init__(numVertices, directed) # this can be written as super().__init__(numVertices, directed)
+           super(AdjacencyMatrixGraph, self).__init__(numVertices, directed) 
+
+         # this can be written as super().__init__(numVertices, directed)
            self.matrix = np.zeros((numVertices, directed))
 
       def add_edge(self, v1, v2, weight=1):
