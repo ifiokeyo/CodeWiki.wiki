@@ -1,20 +1,20 @@
-import queue from Queue
-from graph import *
+ import queue from Queue
+ from graph import *
 
-def breadth_first(graph, start=0):
-    queue = Queue()
-    queue.put(start)
-    visited = np.zeros(graph.numVertices)
+ def breadth_first(graph, start=0):
+     queue = Queue()
+     queue.put(start)
+     visited = np.zeros(graph.numVertices)
 
-    while not queue.empty():
-          vertex = queue.get()
-          if visited[vertex] == 1:
-             continue
+     while not queue.empty():
+           vertex = queue.get()
+           if visited[vertex] == 1:
+              continue
           
-          print("Visit: ", vertex)
+           print("Visit: ", vertex)
 
-          visited[vertex] = 1
-          for v in graph.get_adjacency_vertices(vertex):
-              if visited[v] != 1:
-                 queue.put(v)
+           visited[vertex] = 1
+           for v in graph.get_adjacency_vertices(vertex):
+               if visited[v] != 1:
+                  queue.put(v)
  
