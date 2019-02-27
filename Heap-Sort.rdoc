@@ -29,17 +29,17 @@
      
         heapify(arr, n, largest) 
 
-
-
+ 
+ 
  # The main function to sort an array of given size 
 
- def heapSort(arr): 
-     n = len(arr) 
-     
-     # Build a maxheap. 
-	
+ def heapSort(arr):
+     n = len(arr)
+
+     # Build a maxheap
+
      for i in range(n, -1, -1):
-         heapify(arr, n, i) 
+         heapify(arr, n, i)
 
      # One by one extract elements 
 
