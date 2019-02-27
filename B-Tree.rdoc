@@ -6,7 +6,8 @@
         self.right = None
         self.data = data
 
-# Insert method to create nodes
+    # Insert method to create nodes
+
     def insert(self, data):
 
         if self.data:
@@ -22,7 +23,9 @@
                     self.right.insert(data)
         else:
             self.data = data
-# findval method to compare the value with nodes
+
+    # findval method to compare the value with nodes
+
     def search_val(self, lookup_val):
         if lookup_val < self.data:
             if self.left is None:
@@ -34,7 +37,9 @@
             return self.right.search_val(lookup_val)
         else:
             print(str(self.data) + ' is found')
-# Print the tree
+
+    # Print the tree
+
     def PrintTree(self):
         if self.left:
             self.left.PrintTree()
@@ -43,9 +48,9 @@
             self.right.PrintTree()
 
 
-root = Node(12)
-root.insert(6)
-root.insert(14)
-root.insert(3)
-print(root.search_val(7))
-print(root.search_val(14))
+ root = Node(12)
+ root.insert(6)
+ root.insert(14)
+ root.insert(3)
+ print(root.search_val(7))
+ print(root.search_val(14))
